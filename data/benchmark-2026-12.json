@@ -2,9 +2,22 @@
   "dataset": "CitedPulse Indie SaaS AI Visibility Benchmark (December 2026)",
   "source": "https://citedpulse.com/guides/indie-saas-ai-visibility-benchmark",
   "methodology": "5 unbranded buyer-intent prompts per brand probed across live web-grounded AI search engines (Perplexity Sonar + Google Gemini). Scores reflect mention rate, recommendation position, and citation breadth.",
-  "generated_at": "2026-12-03T14:22:42.952Z",
-  "count": 7,
+  "generated_at": "2026-12-03T14:23:20.427Z",
+  "count": 11,
   "brands": [
+    {
+      "brand": "Plausible",
+      "domain": "plausible.io",
+      "category": "Lightweight privacy-friendly web analytics tools",
+      "visibility_score": 97,
+      "mention_rate_pct": null,
+      "avg_rank": null,
+      "positive_sentiment_pct": null,
+      "cited_sources_count": null,
+      "tech_geo_score": null,
+      "audited_at": "2026-12-03 08:41:27",
+      "live_report_url": "https://citedpulse.com/r/plausible-io-b213dd"
+    },
     {
       "brand": "Lemon Squeezy",
       "domain": "lemonsqueezy.com",
@@ -71,6 +84,19 @@
       "live_report_url": "https://citedpulse.com/r/supabase-com-cf242a"
     },
     {
+      "brand": "PostHog",
+      "domain": "posthog.com",
+      "category": "Product analytics and session replay tools",
+      "visibility_score": 87,
+      "mention_rate_pct": null,
+      "avg_rank": null,
+      "positive_sentiment_pct": null,
+      "cited_sources_count": null,
+      "tech_geo_score": null,
+      "audited_at": "2026-12-03 08:41:36",
+      "live_report_url": "https://citedpulse.com/r/posthog-com-5a0f34"
+    },
+    {
       "brand": "Tally",
       "domain": "tally.so",
       "category": "Free online form builder",
@@ -95,6 +121,32 @@
       "tech_geo_score": null,
       "audited_at": "2026-12-03 08:43:36",
       "live_report_url": "https://citedpulse.com/r/usefathom-com-32093d"
+    },
+    {
+      "brand": "Buttondown",
+      "domain": "buttondown.com",
+      "category": "Simple email newsletter publishing software",
+      "visibility_score": 75,
+      "mention_rate_pct": null,
+      "avg_rank": null,
+      "positive_sentiment_pct": null,
+      "cited_sources_count": null,
+      "tech_geo_score": null,
+      "audited_at": "2026-12-03 08:42:42",
+      "live_report_url": "https://citedpulse.com/r/buttondown-com-785ef1"
+    },
+    {
+      "brand": "Crisp",
+      "domain": "crisp.chat",
+      "category": "AI customer support and messaging platform",
+      "visibility_score": 38,
+      "mention_rate_pct": null,
+      "avg_rank": null,
+      "positive_sentiment_pct": null,
+      "cited_sources_count": null,
+      "tech_geo_score": null,
+      "audited_at": "2026-12-03 08:42:51",
+      "live_report_url": "https://citedpulse.com/r/crisp-chat-5a2797"
     }
   ]
 }
