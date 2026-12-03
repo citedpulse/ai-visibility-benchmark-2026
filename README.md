@@ -34,3 +34,16 @@ Full methodology & limitations: [AI Visibility Score Methodology](https://citedp
 - **Free 30-second AI Visibility Audit** (with live Perplexity citations & technical AI crawler check): https://citedpulse.com
 - **Free `llms.txt` Generator** (no signup): https://citedpulse.com/tools/llms-txt-generator
 - **Full Benchmark Analysis**: https://citedpulse.com/guides/indie-saas-ai-visibility-benchmark
+
+## Machine-Readable Dataset & Zero-Dependency CLI
+
+- **Structured JSON dataset**: [`data/benchmark-2026-12.json`](./data/benchmark-2026-12.json) (11 live indie SaaS brands with visibility scores and direct live audit URLs).
+- **Free CLI GEO Technical Readiness Checker** (zero dependencies, Node 18+ or Bun):
+
+```bash
+node scripts/check-geo.mjs https://resend.com
+```
+
+Checks `robots.txt` AI crawler rules (`GPTBot`, `OAI-SearchBot`, `PerplexityBot`, `ClaudeBot`), `/llms.txt`, non-JS SSR readability, and JSON-LD schema.
+
+Prefer a browser UI? Try the free [AI Crawler Checker](https://citedpulse.com/tools/ai-crawler-checker) or run a full multi-engine AI Share-of-Voice audit at [citedpulse.com](https://citedpulse.com).
