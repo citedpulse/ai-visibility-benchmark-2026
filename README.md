@@ -70,3 +70,20 @@ Full open methodology: [AI Visibility Score Methodology](https://citedpulse.com/
 - [How to Track ChatGPT, Perplexity & Claude Traffic in GA4](https://citedpulse.com/guides/track-ai-search-traffic-ga4)
 - [Best Free AI Visibility Checkers in 2026](https://citedpulse.com/compare/best-free-ai-visibility-checkers)
 - [HubSpot AI Search Grader vs CitedPulse](https://citedpulse.com/compare/hubspot-ai-search-grader-alternative)
+
+
+## Free Zero-Signup GEO Tools Suite (v2.1 — December 2026)
+
+All tools below run free with zero login at [citedpulse.com](https://citedpulse.com):
+
+| Tool | What It Checks | Direct Link |
+|---|---|---|
+| **AI Visibility Audit** | 15s live ChatGPT, Perplexity & Gemini share-of-voice + exact cited URLs | [citedpulse.com](https://citedpulse.com) |
+| **Google vs. AI Site Ranking Checker** | Side-by-side Google Top 30 + AI citation rank in 7 languages (EN/JA/DE/ES/KO/FR/PT) | [Site Ranking Checker](https://citedpulse.com/site-ranking-checker) |
+| **Non-JS AI Crawler HTML & SSR Checker** | Inspect exact raw HTML seen by GPTBot, OAI-SearchBot, PerplexityBot & ClaudeBot without JS | [Non-JS SSR Checker](https://citedpulse.com/tools/non-js-ssr-checker) |
+| **GEO JSON-LD Schema Generator & Validator** | Inspect live JSON-LD or generate copy-ready `Organization.sameAs` + `SoftwareApplication` + `FAQPage` `@graph` | [GEO Schema Generator](https://citedpulse.com/tools/geo-schema-generator) |
+| **AI Search & GEO Traffic ROI Calculator** | Estimate Google AI Overviews zero-click risk vs. AI citation pipeline upside | [GEO ROI Calculator](https://citedpulse.com/tools/ai-search-roi-calculator) |
+| **AI `robots.txt` Generator** | Generate clean crawl policies separating 18 AI search vs. training crawlers | [AI robots.txt Generator](https://citedpulse.com/tools/robots-txt-ai-generator) |
+| **`llms.txt` Validator & Generator** | 8-point `llmstxt.org` spec audit, fake-200 SPA check, dead link patrol & token budget | [llms.txt Validator](https://citedpulse.com/tools/llms-txt-validator) |
+| **Live Edge SVG Badge** | Embeddable Shields-style GEO score badge for GitHub READMEs (`/badge/{domain}.svg`) | [Badge Guide](https://citedpulse.com/guides/ai-visibility-badge-for-github-readme) |
+| **Free Chrome Extension** | 1-click browser toolbar check on Chrome Web Store | [Chrome Extension](https://citedpulse.com/tools/chrome-extension) |
