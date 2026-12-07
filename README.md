@@ -1,12 +1,33 @@
-# 2026 Indie SaaS AI Visibility (GEO) Benchmark & CLI
+# 2026 Indie SaaS AI Visibility (GEO) Benchmark & Technical Audit CLI
 
-[![Dataset](https://img.shields.io/badge/Dataset-2026--12-10b981)](./data/benchmark-2026-12.json)
-[![CLI](https://img.shields.io/badge/CLI-Zero--Dependency-0f172a)](./scripts/check-geo.mjs)
-[![Free Audit](https://img.shields.io/badge/Free_Audit-citedpulse.com-059669)](https://citedpulse.com/?utm_source=github)
+[![Free Live Audit](https://img.shields.io/badge/Free_15s_Audit-citedpulse.com-059669?style=flat-square)](https://citedpulse.com/?utm_source=github&utm_medium=readme_badge)
+[![Chrome Extension](https://img.shields.io/badge/Chrome_Extension-GEO_Checker-2563eb?style=flat-square)](https://citedpulse.com/tools/ai-crawler-checker?utm_source=github&utm_medium=readme_badge)
+[![Dataset](https://img.shields.io/badge/Dataset-2026--12-10b981?style=flat-square)](./data/benchmark-2026-12.json)
+[![CLI](https://img.shields.io/badge/CLI-Zero--Dependency_Node_18%2B-0f172a?style=flat-square)](./scripts/check-geo.mjs)
+[![License: MIT](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](./LICENSE)
 
-Open benchmark dataset measuring how often AI search engines (**Perplexity**, **Google Gemini**, and **ChatGPT Search**) recommend well-known bootstrapped and indie SaaS brands across real unbranded buyer-intent prompts — plus a **zero-dependency CLI** to test whether `GPTBot`, `OAI-SearchBot`, `PerplexityBot`, and `ClaudeBot` can read any website without JavaScript.
+**Is ChatGPT, Perplexity, or Gemini recommending your competitors instead of you?**
 
-Built and maintained by **[CitedPulse](https://citedpulse.com/?utm_source=github)** (`citedpulse.com`) — an AI Search Visibility & Generative Engine Optimization (GEO) tracker.
+This repository publishes our open **2026 Indie SaaS AI Visibility (GEO) Benchmark** plus a **zero-dependency CLI** that checks in 2 seconds whether `GPTBot`, `OAI-SearchBot`, `PerplexityBot`, and `ClaudeBot` can read your site without JavaScript. Built and maintained by **[CitedPulse](https://citedpulse.com/?utm_source=github&utm_medium=intro)** (`citedpulse.com`).
+
+```bash
+# Run a 2-second local Technical GEO check on any domain (Node 18+ or Bun)
+node scripts/check-geo.mjs https://your-domain.com
+```
+
+### CLI (Local Technical Check) vs. CitedPulse Web (Live Multi-Engine Citations)
+
+| Capability | Open-Source CLI (`check-geo.mjs`) | [CitedPulse Free Web Audit](https://citedpulse.com/?utm_source=github&utm_medium=compare) (No Signup) | [CitedPulse $9 7-Day Pass / Pro](https://citedpulse.com/pricing?utm_source=github&utm_medium=compare) |
+|---|---|---|---|
+| `robots.txt` AI crawler rules (`GPTBot`, `OAI-SearchBot`, `PerplexityBot`, `ClaudeBot`) | ✅ Local | ✅ Live | ✅ Automated |
+| Non-JS raw HTML readability (catch blank React/Vite SPAs) | ✅ Local | ✅ Live viewer | ✅ Tracked |
+| JSON-LD Schema & `/llms.txt` detection | ✅ Check only | ✅ Auto-generator | ✅ Copy-ready fix kit |
+| Live unbranded buyer prompts on **Perplexity, Gemini & ChatGPT** | — | ✅ 5 prompts free | ✅ 10–100+ prompts + reruns |
+| Exact **Competitor Share of Voice** & third-party cited URLs | — | ✅ Preview | ✅ Full URL list + CSV/PDF |
+| Shareable SVG Visibility Badge (`citedpulse.com/badge/<domain>.svg`) | — | ✅ Free embed | ✅ Free embed |
+
+> **Skip local setup — test your own domain in 15 seconds (zero signup, no credit card):**
+> 👉 **[Run Free Live AI Visibility Audit on citedpulse.com →](https://citedpulse.com/?utm_source=github&utm_medium=hero_cta)** · **[View Full Leaderboard →](https://citedpulse.com/leaderboard?utm_source=github&utm_medium=hero_cta)**
 
 ---
 
