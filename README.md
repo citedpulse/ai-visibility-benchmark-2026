@@ -25,9 +25,10 @@ node scripts/check-geo.mjs https://your-domain.com
 | Live unbranded buyer prompts on **Perplexity, Gemini & ChatGPT** | — | ✅ 5 prompts free | ✅ 10–100+ prompts + reruns |
 | Exact **Competitor Share of Voice** & third-party cited URLs | — | ✅ Preview | ✅ Full URL list + CSV/PDF |
 | Shareable SVG Visibility Badge (`citedpulse.com/badge/<domain>.svg`) | — | ✅ Free embed | ✅ Free embed |
+| Local vertical audit (**US Law Firms**: Avvo, Justia, SuperLawyers & GBP gaps) | — | ✅ [1-Click Austin PI Demo](https://citedpulse.com/law-firm-ai-visibility-audit?autorun=1&utm_source=github&utm_medium=compare) | ✅ Full local rival & schema report |
 
 > **Skip local setup — test your own domain in 15 seconds (zero signup, no credit card):**
-> 👉 **[Run Free Live AI Visibility Audit on citedpulse.com →](https://citedpulse.com/?utm_source=github&utm_medium=hero_cta)** · **[View Full Leaderboard →](https://citedpulse.com/leaderboard?utm_source=github&utm_medium=hero_cta)**
+> 👉 **[Run Free Live AI Visibility Audit →](https://citedpulse.com/?autorun=1&utm_source=github&utm_medium=hero_cta)** · **[Law Firm AI Visibility Audit →](https://citedpulse.com/law-firm-ai-visibility-audit?utm_source=github&utm_medium=hero_cta)** · **[Google + AI Rank Checker →](https://citedpulse.com/site-ranking-checker?utm_source=github&utm_medium=hero_cta)** · **[Pricing ($9 Pass / $29–$149/mo) →](https://citedpulse.com/pricing?utm_source=github&utm_medium=hero_cta)**
 
 ---
 
